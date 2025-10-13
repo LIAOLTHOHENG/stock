@@ -230,6 +230,9 @@ public class DailySchedule {
         }
 
         String mid = stockDailyMapper.getMidIncrese(date);
+        if(mid==null){
+            return;
+        }
         DailyReport dailyReport = new DailyReport();
         dailyReport.setTradeDate(LocalDate.parse(date, formatter1));
         dailyReport.setMidPctChg(new BigDecimal(mid));

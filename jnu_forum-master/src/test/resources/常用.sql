@@ -38,7 +38,7 @@ SELECT
             ROUND(((sd.close/sd.pre_close)-1)*100, 2), '%'
             ')'
         )
-        ORDER BY sd.amount DESC
+        ORDER BY ROUND(((sd.close/sd.pre_close)-1)*100, 2) DESC
         SEPARATOR ','
     ) AS names,
     -- 计算比例值
@@ -154,7 +154,7 @@ select  * from user_tag_relation utr where symbol ='002530' order by `date` desc
 select * from stock_daily sd order by trade_date desc;
 select * from user_tag_relation utr where FTagId =5 and `date` ='20250925';
 delete from stock_daily where trade_date ='20250925';
-delete from user_tag_relation where `date` ='20250925';
+delete from user_tag_relation where `date` ='20251013';
 delete from daily_report where trade_date ='20250925';
 select count(1) from stock_basic sb where industry ='家电行业';
 
