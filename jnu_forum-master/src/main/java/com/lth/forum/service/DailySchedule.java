@@ -137,6 +137,7 @@ public class DailySchedule {
             // 处理错误
             String errorMsg = response != null ? response.getMsg() : "请求失败";
             System.err.println("API调用失败: " + errorMsg);
+            return;
         }
         //计算耗时
         long startTime2 = System.currentTimeMillis();
