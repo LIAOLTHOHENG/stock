@@ -35,6 +35,7 @@ class TuShareScheduleIntegrationTest {
     @Test
     void normalTask() {
         eastMoneyCrawler.init();
+
         dailySchedule.getAllStockDaily(null);
         tagTask.setUserTag(null, null, null);
         dailySchedule.runDailyReport(null);
